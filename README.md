@@ -2,11 +2,11 @@
 
 Just one of the things I'm learning. https://github.com/hchiam/learning
 
-`node` = runtime environment for JS
+`node` = used for running JS (runtime environment)
 
 `nvm` = used for version of node
 
-`npm` = package manager
+`npm` = used for packages/dependencies
 
 ## tutorial 1:
 

@@ -6,7 +6,7 @@ Just one of the things I'm learning. https://github.com/hchiam/learning
 
 `nvm` = used for version of `node`
 
-`npm` = used for `node` packages/dependencies
+`npm` = used for `node` packages/dependencies but also for running scripts in a ***package.json*** file
 
 ## tutorial 1:
 
@@ -159,6 +159,20 @@ To check what's globally installed with npm: (at depth 0)
 
 ```sh
 npm list -g --depth=0
+```
+
+other notes
+
+having `pre`- and `post`- as the starts of script command names have special behaviour, e.g. if you run `npm run something` with the following package.json setup:
+
+```json
+{
+  "scripts": {
+    "something": "echo 'prints second'",
+    "presomething": "echo 'prints first'",
+    "postsomething": "echo 'prints third'"
+  }
+}
 ```
 
 ## more JS stuff:

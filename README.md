@@ -4,9 +4,9 @@ Just one of the things I'm learning. https://github.com/hchiam/learning
 
 `node` = used for running JS (runtime environment)
 
-`nvm` = used for version of node
+`nvm` = used for version of `node`
 
-`npm` = used for packages/dependencies
+`npm` = used for `node` packages/dependencies
 
 ## tutorial 1:
 

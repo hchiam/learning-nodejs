@@ -2,6 +2,12 @@
 
 Just one of the things I'm learning. https://github.com/hchiam/learning
 
+`node` = runtime environment for JS
+
+`nvm` = used for version of node
+
+`npm` = package manager
+
 ## tutorial 1:
 
 [LearnCode.academy tutorial on YouTube](https://www.youtube.com/watch?annotation_id=annotation_444363647&feature=iv&index=3&list=PLoYCgNOIyGAApoDfJHjmMgGNlYenKg5jO&src_vid=pU9Q6oiQNd0&v=FqMIyTH9wSg)
